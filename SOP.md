@@ -1,3 +1,6 @@
+
+<img width="500" height="190" alt="Run on History Logo" src="https://github.com/user-attachments/assets/0532ff46-42ea-4981-8a10-084a78622954" />
+
 # Editors Formatting SOP
 
 **Policy Owner:** Run on History  
