@@ -20,7 +20,7 @@ Here is my test
 3. [How to purchase a game](#how-to-purchase-a-game)
 4. [How to run a game](#how-to-run-a-game)
 
-
+5. Is this how this function works?
 ## What is GOG?
 GOG is a digital distribution platform to:
 - Purchase video games.
